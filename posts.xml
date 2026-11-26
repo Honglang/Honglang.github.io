@@ -19,6 +19,58 @@
 <generator>quarto-1.11.9</generator>
 <lastBuildDate>Tue, 10 Nov 2026 00:00:00 GMT</lastBuildDate>
 <item>
+  <title>Statistics Seminar: Spatial Transcriptomics: Identifying Spatially Variable Genes</title>
+  <dc:creator>Honglang Wang</dc:creator>
+  <link>https://honglang.github.io/posts/2026-12-yu-chen-seminar/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="../../seminars/YuChen/index.html"><img src="https://honglang.github.io/posts/2026-12-yu-chen-seminar/flyer.png" class="img-fluid figure-img"></a></p>
+<figcaption>Seminar flyer for Yu Chen</figcaption>
+</figure>
+</div>
+<section id="statistics-seminar-fall-2026" class="level2">
+<h2 class="anchored" data-anchor-id="statistics-seminar-fall-2026">Statistics Seminar: Fall 2026</h2>
+<p><strong>Speaker</strong>: Yu Chen, Ph.D.&nbsp;Student, Department of Mathematical Sciences, IU Indianapolis.</p>
+<p><strong>Talk time</strong>: December 8, 2026, 12:15–1:15 p.m. EST</p>
+<p><strong>Meeting format</strong>: In person in seminar room <strong>LD 265</strong>, IU Indianapolis.</p>
+</section>
+<section id="presentation-overview" class="level2">
+<h2 class="anchored" data-anchor-id="presentation-overview">Presentation overview</h2>
+<p>Yu Chen will discuss two statistical approaches to identifying spatially variable genes in spatial transcriptomics. These data combine gene-expression measurements with tissue locations, making it possible to study how expression changes across space. The presentation will distinguish overall spatial variation from variation within a particular cell type.</p>
+<p>Weber and colleagues introduce nnSVG, which uses nearest-neighbor Gaussian processes to identify spatially variable genes while reducing computational cost. Shang, Wu, and Zhou introduce Celina, which uses a spatially varying coefficient model to detect cell type-specific spatial expression patterns. Together, the papers motivate a discussion of scalability, cell-type composition, and the biological questions addressed by different definitions of spatial variation.</p>
+</section>
+<section id="readings" class="level2">
+<h2 class="anchored" data-anchor-id="readings">Readings</h2>
+<p>Weber, L. M., Saha, A., Datta, A., Hansen, K. D., &amp; Hicks, S. C. (2023). nnSVG for the scalable identification of spatially variable genes using nearest-neighbor Gaussian processes. Nature Communications, 14, 4059. <a href="https://doi.org/10.1038/s41467-023-39748-z">Read online</a>.</p>
+<p>Shang, L., Wu, P., &amp; Zhou, X. (2025). Statistical identification of cell type-specific spatially variable genes in spatial transcriptomics. Nature Communications, 16, 1059. <a href="https://doi.org/10.1038/s41467-025-56280-4">Read online</a>.</p>
+<p><a href="../../seminar2026fall.html">View the Fall 2026 seminar schedule</a>.</p>
+<!-- 
+AddToAny check more: https://www.addtoany.com/buttons/for/website 
+Using includes will make edits easier, will only need to add or remove button here if needed.
+https://quarto.org/docs/authoring/includes.html
+-->
+<div class="a2a_kit a2a_kit_size_32 a2a_default_style">
+<p><a class="a2a_dd" href="https://www.addtoany.com/share"></a> <a class="a2a_button_linkedin"></a> <a class="a2a_button_x"></a> <a class="a2a_button_facebook"></a> <a class="a2a_button_whatsapp"></a> <a class="a2a_button_wechat"></a> <a class="a2a_button_sina_weibo"></a> <a class="a2a_button_copy_link"></a> <a class="a2a_button_email"></a></p>
+</div>
+<script async="" src="https://static.addtoany.com/menu/page.js"></script>
+
+
+</section>
+
+ ]]></description>
+  <category>news</category>
+  <category>event</category>
+  <category>seminar</category>
+  <guid>https://honglang.github.io/posts/2026-12-yu-chen-seminar/</guid>
+  <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://honglang.github.io/posts/2026-12-yu-chen-seminar/profile.jpg" medium="image" type="image/jpeg" height="81" width="144"/>
+</item>
+<item>
   <title>Statistics Seminar: What Are Diffusion Models?</title>
   <dc:creator>Honglang Wang</dc:creator>
   <link>https://honglang.github.io/posts/2026-12-chen-cheng-seminar/</link>
@@ -119,58 +171,6 @@ https://quarto.org/docs/authoring/includes.html
   <guid>https://honglang.github.io/posts/2026-11-brad-moss-seminar/</guid>
   <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
   <media:content url="https://honglang.github.io/posts/2026-11-brad-moss-seminar/profile.jpg" medium="image" type="image/jpeg" height="144" width="144"/>
-</item>
-<item>
-  <title>Statistics Seminar: Spatial Transcriptomics: Identifying Spatially Variable Genes</title>
-  <dc:creator>Honglang Wang</dc:creator>
-  <link>https://honglang.github.io/posts/2026-12-yu-chen-seminar/</link>
-  <description><![CDATA[ 
-
-
-
-
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="../../seminars/YuChen/index.html"><img src="https://honglang.github.io/posts/2026-12-yu-chen-seminar/flyer.png" class="img-fluid figure-img"></a></p>
-<figcaption>Seminar flyer for Yu Chen</figcaption>
-</figure>
-</div>
-<section id="statistics-seminar-fall-2026" class="level2">
-<h2 class="anchored" data-anchor-id="statistics-seminar-fall-2026">Statistics Seminar: Fall 2026</h2>
-<p><strong>Speaker</strong>: Yu Chen, Ph.D.&nbsp;Student, Department of Mathematical Sciences, IU Indianapolis.</p>
-<p><strong>Talk time</strong>: December 8, 2026, 12:15–1:15 p.m. EST</p>
-<p><strong>Meeting format</strong>: In person in seminar room <strong>LD 265</strong>, IU Indianapolis.</p>
-</section>
-<section id="presentation-overview" class="level2">
-<h2 class="anchored" data-anchor-id="presentation-overview">Presentation overview</h2>
-<p>Yu Chen will discuss two statistical approaches to identifying spatially variable genes in spatial transcriptomics. These data combine gene-expression measurements with tissue locations, making it possible to study how expression changes across space. The presentation will distinguish overall spatial variation from variation within a particular cell type.</p>
-<p>Weber and colleagues introduce nnSVG, which uses nearest-neighbor Gaussian processes to identify spatially variable genes while reducing computational cost. Shang, Wu, and Zhou introduce Celina, which uses a spatially varying coefficient model to detect cell type-specific spatial expression patterns. Together, the papers motivate a discussion of scalability, cell-type composition, and the biological questions addressed by different definitions of spatial variation.</p>
-</section>
-<section id="readings" class="level2">
-<h2 class="anchored" data-anchor-id="readings">Readings</h2>
-<p>Weber, L. M., Saha, A., Datta, A., Hansen, K. D., &amp; Hicks, S. C. (2023). nnSVG for the scalable identification of spatially variable genes using nearest-neighbor Gaussian processes. Nature Communications, 14, 4059. <a href="https://doi.org/10.1038/s41467-023-39748-z">Read online</a>.</p>
-<p>Shang, L., Wu, P., &amp; Zhou, X. (2025). Statistical identification of cell type-specific spatially variable genes in spatial transcriptomics. Nature Communications, 16, 1059. <a href="https://doi.org/10.1038/s41467-025-56280-4">Read online</a>.</p>
-<p><a href="../../seminar2026fall.html">View the Fall 2026 seminar schedule</a>.</p>
-<!-- 
-AddToAny check more: https://www.addtoany.com/buttons/for/website 
-Using includes will make edits easier, will only need to add or remove button here if needed.
-https://quarto.org/docs/authoring/includes.html
--->
-<div class="a2a_kit a2a_kit_size_32 a2a_default_style">
-<p><a class="a2a_dd" href="https://www.addtoany.com/share"></a> <a class="a2a_button_linkedin"></a> <a class="a2a_button_x"></a> <a class="a2a_button_facebook"></a> <a class="a2a_button_whatsapp"></a> <a class="a2a_button_wechat"></a> <a class="a2a_button_sina_weibo"></a> <a class="a2a_button_copy_link"></a> <a class="a2a_button_email"></a></p>
-</div>
-<script async="" src="https://static.addtoany.com/menu/page.js"></script>
-
-
-</section>
-
- ]]></description>
-  <category>news</category>
-  <category>event</category>
-  <category>seminar</category>
-  <guid>https://honglang.github.io/posts/2026-12-yu-chen-seminar/</guid>
-  <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-  <media:content url="https://honglang.github.io/posts/2026-12-yu-chen-seminar/profile.jpg" medium="image" type="image/jpeg" height="81" width="144"/>
 </item>
 <item>
   <title>Statistics Seminar: To Explain or to Predict?</title>
