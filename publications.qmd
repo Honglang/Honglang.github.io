@@ -22,7 +22,7 @@ Ran Mo<sup>GS</sup>, **Honglang Wang**. 2026. [Outlier Resistant Inference for C
 
 <center><hr style="width:50%"></center>
 
-Yishan Cui<sup>GS</sup>, **Honglang Wang**. 2026. Empirical likelihood-based efficient semiparametric inference for longitudinal data. *The Canadian Journal of Statistics*. Accepted July 10, 2026.
+Yishan Cui<sup>GS</sup>, **Honglang Wang**. 2026. Empirical likelihood-based efficient semiparametric inference for longitudinal data. *The Canadian Journal of Statistics*. doi: [10.1002/cjs.70113](https://doi.org/10.1002/cjs.70113). Accepted July 10, 2026.
 
 <center><hr style="width:50%"></center>
 
